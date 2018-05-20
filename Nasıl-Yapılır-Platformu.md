@@ -11,4 +11,4 @@ nasıList platformunun işleyişi ise kısaca şöyle. Kullanıcıların arama m
 İlerleyen Dönem Hedefleri Arasında Tam Kullanıcı Odaklanması ve Yurtdışına Açılmak
 Halihazırda Türkiye’de bu kadar geniş çaplı bir benzeri platformu olmayan nasıList’in yurtdışındaki rakipleri karşısında ise ilerleyen dönem hedefleri olarak tam kullanıcı odaklanması ile herşeyi kullanıcıya bırakarak, şuan kendi ekibi ile oluşturulan nasıl yapılır içeriklerini kullanıcıların eklemesi ya da düzenlemesine imkan sunacak. Ayrıca çoklu dil seçeneğini hayata geçirip yurtdışına açılmayı hedefleyerek Türkiye’de olduğu gibi dünyadaki insanlara da faydalı olmayı hedefliyor.
 
-Aklınızdaki [nasıl yapılır](https://nasilist.com/) ya da nasıl sorularına etkili bir cevap arıyorsanız daha fazla bilgi için [nasıList Hakkında](https://nasilist.com/nasilist-hakkinda/) sayfasını ziyaret ederek sorulara cevap bulabilirsiniz.
+Aklınızdaki [nasıl yapılır](https://nasilist.com/) ya da nasıl sorularına etkili bir cevap arıyorsanız daha fazla bilgi için [nasıList](https://nasilist.com/nasilist-hakkinda/) sayfasını ziyaret ederek sorulara cevap bulabilirsiniz.
